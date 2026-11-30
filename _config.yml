@@ -27,6 +27,15 @@ navbar-links:
   Teaching: "teaching"
   Opportunities: "opportunities"
 
+# Korean labels for the navbar (used by the EN/KO toggle)
+navbar-links-ko:
+  Home: "홈"
+  Members: "구성원"
+  Publications: "논문"
+  Projects: "연구"
+  Teaching: "강의"
+  Opportunities: "학생 모집"
+
 ################
 # --- Logo --- #
 ################
@@ -179,6 +188,8 @@ collections:
 # If you have common JavaScript files that should be included in every page, list them here
 #site-js:
 #  - "/assets/js/custom-script.js"
+site-js:
+  - "/assets/js/lang-toggle.js"
 
 #################################
 # --- Web Analytics Section --- #

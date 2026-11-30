@@ -1,4 +1,5 @@
 - group: Principal Investigator
+  group_ko: 책임교수
   people:
     - name: Byungchul Kim
       slug: byungchul-kim
@@ -13,6 +14,7 @@
       # scholar: https://scholar.google.com/citations?user=KPQ53S0AAAAJ&hl=en
 
 - group: Graduate Students
+  group_ko: 대학원생
   people:
     - name: Junwon Lee
       slug: jwlee_member
@@ -41,6 +43,7 @@
       website: https://example.com/
 
 - group: Undergraduate Researchers
+  group_ko: 학부연구생
   people: 
     - name: Geonwoo Kim
       slug: gwkim_member

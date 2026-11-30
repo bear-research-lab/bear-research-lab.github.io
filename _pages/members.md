@@ -1,11 +1,12 @@
 ---
 layout: page
 title: Members
+title-ko: 구성원
 permalink: /members/
 ---
 
 {% for block in site.data.members %}
-### {{ block.group }}
+### {% if block.group_ko %}<span class="lang-en">{{ block.group }}</span><span class="lang-ko">{{ block.group_ko }}</span>{% else %}{{ block.group }}{% endif %}
 
 {% assign group_name = block.group | default: "" | strip | downcase %}
 
@@ -38,10 +39,10 @@ permalink: /members/
         </div>
         <div class="member-links">
           {% if person.website %}
-            <a class="btn" href="{{ person.website }}" target="_blank" rel="noopener">Website</a>
+            <a class="btn" href="{{ person.website }}" target="_blank" rel="noopener"><span class="lang-en">Website</span><span class="lang-ko">웹사이트</span></a>
           {% endif %}
           {% if detail %}
-            <a class="btn" href="{{ detail.url | relative_url }}">More info</a>
+            <a class="btn" href="{{ detail.url | relative_url }}"><span class="lang-en">More info</span><span class="lang-ko">자세히 보기</span></a>
           {% endif %}
         </div>
       </div>
@@ -76,10 +77,10 @@ permalink: /members/
         </div>
         <div class="member-links">
           {% if person.website %}
-            <a class="btn" href="{{ person.website }}" target="_blank" rel="noopener">Website</a>
+            <a class="btn" href="{{ person.website }}" target="_blank" rel="noopener"><span class="lang-en">Website</span><span class="lang-ko">웹사이트</span></a>
           {% endif %}
           {% if detail %}
-            <a class="btn" href="{{ detail.url | relative_url }}">More info</a>
+            <a class="btn" href="{{ detail.url | relative_url }}"><span class="lang-en">More info</span><span class="lang-ko">자세히 보기</span></a>
           {% endif %}
         </div>
       </div>
@@ -114,15 +115,15 @@ permalink: /members/
         </div>
         {% if person.role %}<div class="member-role">{{ person.role }}</div>{% endif %}
         {% if person.affiliation %}<div class="member-affiliation">{{ person.affiliation }}</div>{% endif %}
-        {% if person.office %}<div class="member-office"><span class="label">Office:</span> {{ person.office }}</div>{% endif %}
-        {% if person.phone %}<div class="member-phone"><span class="label">Phone:</span> {{ person.phone }}</div>{% endif %}
-        {% if person.email %}<div class="member-email"><span class="label">Email:</span> {{ person.email }}</div>{% endif %}
+        {% if person.office %}<div class="member-office"><span class="label"><span class="lang-en">Office:</span><span class="lang-ko">연구실:</span></span> {{ person.office }}</div>{% endif %}
+        {% if person.phone %}<div class="member-phone"><span class="label"><span class="lang-en">Phone:</span><span class="lang-ko">전화:</span></span> {{ person.phone }}</div>{% endif %}
+        {% if person.email %}<div class="member-email"><span class="label"><span class="lang-en">Email:</span><span class="lang-ko">이메일:</span></span> {{ person.email }}</div>{% endif %}
         <div class="member-links">
-          {% if person.website %}<a href="{{ person.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+          {% if person.website %}<a href="{{ person.website }}" target="_blank" rel="noopener"><span class="lang-en">Website</span><span class="lang-ko">웹사이트</span></a>{% endif %}
           {% if person.linkedin %}<a href="{{ person.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
           {% if person.scholar %}<a href="{{ person.scholar }}" target="_blank" rel="noopener">Scholar</a>{% endif %}
           {% if detail %}
-            <a class="btn" href="{{ detail.url | relative_url }}">More info</a>
+            <a class="btn" href="{{ detail.url | relative_url }}"><span class="lang-en">More info</span><span class="lang-ko">자세히 보기</span></a>
           {% endif %}
         </div>
       </div>
@@ -149,7 +150,7 @@ permalink: /members/
   <a class="team-card" href="{{ team.url | relative_url }}">
     <span class="team-program">{{ team.program }}</span>
     <span class="team-title">{{ team.title }}</span>
-    <span class="team-more">Details &rarr;</span>
+    <span class="team-more"><span class="lang-en">Details</span><span class="lang-ko">자세히</span> &rarr;</span>
   </a>
   {% endfor %}
 </div>

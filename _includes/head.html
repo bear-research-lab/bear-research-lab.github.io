@@ -176,4 +176,14 @@
     {% endfor %}
   {% endif %}
 
+  <!-- EN/KO language toggle: apply the saved choice before first paint -->
+  <script>
+    (function () {
+      var lang = 'en';
+      try { lang = localStorage.getItem('site-lang') === 'ko' ? 'ko' : 'en'; } catch (e) {}
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.setAttribute('lang', lang);
+    })();
+  </script>
+
 </head>

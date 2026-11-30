@@ -26,10 +26,17 @@
           </li>
         {% else %}
           <li class="nav-item">
-            <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
+            {%- assign ko_label = site.navbar-links-ko[link[0]] %}
+            <a class="nav-link" href="{{ link[1] | relative_url }}">{% if ko_label %}<span class="lang-en">{{ link[0] }}</span><span class="lang-ko">{{ ko_label }}</span>{% else %}{{ link[0] }}{% endif %}</a>
           </li>
         {%- endif -%}
-      {%- endfor -%}
+      {%- endfor %}
+      <li class="nav-item">
+        <a class="nav-link lang-toggle" id="lang-toggle" href="#" role="button" title="Switch language / 언어 변경">
+          <span class="fa fa-globe" aria-hidden="true"></span>
+          <span class="lang-en">한국어</span><span class="lang-ko">English</span>
+        </a>
+      </li>
       {% if site.post_search %}
         <li class="nav-item">
           <a class="nav-link" id="nav-search-link" href="#" title="Search">

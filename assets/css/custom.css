@@ -908,3 +908,14 @@ table tr td {
     height: 100%;
     border: 0;
 }
+
+/* ===== EN/KO language toggle =====
+   Mark content with class="lang-en" or class="lang-ko".
+   Unmarked content is shown in both languages. */
+html[data-lang="ko"] .lang-en,
+html:not([data-lang="ko"]) .lang-ko {
+  display: none !important;
+}
+.navbar-custom .nav-link.lang-toggle {
+  white-space: nowrap;
+}
